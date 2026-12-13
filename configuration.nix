@@ -146,7 +146,6 @@
 	    rustup
 #WM/DEs
 	    niri
-	    sway
 #WM stuff
 	    hyprlock
 	    swaybg
@@ -155,6 +154,7 @@
 	    wofi
 	    fuzzel
 	    xwayland-satellite
+	    gamescope
 #games
 	    chess-tui
 	    prismlauncher
@@ -162,6 +162,7 @@
 	    crawl
 #gui apps
 	    #foot
+	    chromium
 	    inkscape
 	    libreoffice-qt
 	    imv
