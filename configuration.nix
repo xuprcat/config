@@ -146,6 +146,7 @@
 	    rustup
 #WM/DEs
 	    niri
+	    sway
 #WM stuff
 	    hyprlock
 	    swaybg
