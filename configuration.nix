@@ -162,7 +162,7 @@
 	    crawl
 #gui apps
 	    #foot
-	    chromium
+	    #chromium
 	    inkscape
 	    libreoffice-qt
 	    imv
