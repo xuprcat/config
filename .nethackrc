@@ -1,0 +1,3 @@
+OPTIONS=windowtype:tty
+OPTIONS=hilite_pet
+OPTIONS=!TUTORIAL
