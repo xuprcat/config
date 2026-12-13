@@ -202,6 +202,7 @@
 	la = "ls -A";
 	cp = "cp -i";
 	mv = "mv -i";
+	mc = "gamescope -f --force-grab-cursor --backend sdl -- prismlauncher";
     };
 
     system.autoUpgrade.enable = true;
